@@ -11,16 +11,17 @@
       font-family: Arial, Helvetica, sans-serif;
       background: #fff8ee;
       color: #2b1a10;
+      padding-bottom: 90px;
     }
     header {
       background: #c8281e;
       color: #fff;
       text-align: center;
-      padding: 36px 16px;
+      padding: 32px 16px;
     }
     header h1 { margin: 0 0 8px; font-size: 2rem; }
     header p { margin: 0; font-size: 1.1rem; color: #ffe08a; }
-    section { max-width: 900px; margin: auto; padding: 28px 16px; }
+    section { max-width: 900px; margin: auto; padding: 24px 16px; }
     h2 {
       color: #c8281e;
       border-bottom: 3px solid #f5a623;
@@ -30,7 +31,7 @@
       background: #f1e2cc;
       border: 2px dashed #c9a46b;
       border-radius: 10px;
-      min-height: 160px;
+      min-height: 140px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -54,17 +55,83 @@
     .item p { margin: 0 0 8px; font-size: 0.95rem; color: #5b4636; }
     .preco { font-weight: bold; color: #2e8b57; font-size: 1.1rem; }
     .aviso { font-size: 0.85rem; color: #8a6a3a; font-style: italic; }
-    .botao {
-      display: inline-block;
+    .linha-add {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 8px;
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-add {
+      background: #f5a623;
+      color: #2b1a10;
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    .btn-verde {
       background: #25a244;
       color: #fff;
-      padding: 14px 28px;
+      padding: 14px 24px;
       border-radius: 30px;
-      text-decoration: none;
       font-weight: bold;
+      font-size: 1.05rem;
+      width: 100%;
+    }
+    .barra-carrinho {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      background: #2b1a10;
+      color: #fff;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10;
+    }
+    .barra-carrinho button {
+      background: #25a244;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+    #carrinho {
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    .linha-carrinho {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+      gap: 8px;
+    }
+    .qtd button {
+      background: #eee;
+      width: 30px; height: 30px;
+      border-radius: 50%;
       font-size: 1.1rem;
     }
-    .centro { text-align: center; }
+    .qtd span { display: inline-block; min-width: 24px; text-align: center; }
+    input, textarea, select {
+      width: 100%;
+      padding: 12px;
+      margin: 6px 0 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+    .total { font-size: 1.2rem; font-weight: bold; margin: 12px 0; text-align: right; }
+    .vazio { color: #8a6a3a; text-align: center; padding: 12px; }
     footer {
       background: #2b1a10;
       color: #f5e6cc;
@@ -81,11 +148,6 @@
     <p>O melhor hot dog da região, até de madrugada</p>
   </header>
 
-  <section class="centro">
-    <a class="botao" href="https://wa.me/55SEUNUMERO">Pedir pelo WhatsApp</a>
-    <p>Entrega sem contato disponível</p>
-  </section>
-
   <section>
     <h2>Nossos destaques</h2>
     <div class="grade">
@@ -98,80 +160,45 @@
   <section>
     <h2>Cardápio</h2>
     <p class="aviso">Itens e preços de exemplo. Serão trocados pelo cardápio real.</p>
-    <div class="grade">
-
-      <div class="item">
-        <div class="foto">Foto</div>
-        <h3>Hot Dog Simples</h3>
-        <p>Pão, salsicha, molhos e batata palha.</p>
-        <span class="preco">R$ 00,00</span>
-      </div>
-
-      <div class="item">
-        <div class="foto">Foto</div>
-        <h3>Hot Dog Completo</h3>
-        <p>Pão, salsicha, presunto, queijo, molhos e batata palha.</p>
-        <span class="preco">R$ 00,00</span>
-      </div>
-
-      <div class="item">
-        <div class="foto">Foto</div>
-        <h3>Hot Dog Duplo</h3>
-        <p>Duas salsichas, queijo, milho, molhos e batata palha.</p>
-        <span class="preco">R$ 00,00</span>
-      </div>
-
-      <div class="item">
-        <div class="foto">Foto</div>
-        <h3>Hot Dog Especial da Casa</h3>
-        <p>Descrição do lanche especial.</p>
-        <span class="preco">R$ 00,00</span>
-      </div>
-
-      <div class="item">
-        <div class="foto">Foto</div>
-        <h3>Lanche (a definir)</h3>
-        <p>Descrição do lanche.</p>
-        <span class="preco">R$ 00,00</span>
-      </div>
-
-      <div class="item">
-        <div class="foto">Foto</div>
-        <h3>Combo</h3>
-        <p>Lanche mais bebida.</p>
-        <span class="preco">R$ 00,00</span>
-      </div>
-
-    </div>
+    <div class="grade" id="lista-lanches"></div>
   </section>
 
   <section>
     <h2>Bebidas</h2>
-    <div class="grade">
-      <div class="item">
-        <h3>Suco</h3>
-        <span class="preco">R$ 00,00</span>
-      </div>
-      <div class="item">
-        <h3>Refrigerante lata</h3>
-        <span class="preco">R$ 00,00</span>
-      </div>
-      <div class="item">
-        <h3>Refrigerante 2 litros</h3>
-        <span class="preco">R$ 00,00</span>
-      </div>
-      <div class="item">
-        <h3>Água</h3>
-        <span class="preco">R$ 00,00</span>
-      </div>
-    </div>
+    <div class="grade" id="lista-bebidas"></div>
   </section>
 
-  <section>
-    <h2>Nosso espaço</h2>
-    <div class="grade">
-      <div class="foto">Espaço para foto do local</div>
-      <div class="foto">Espaço para foto do local</div>
+  <section id="area-pedido">
+    <h2>Seu pedido</h2>
+    <div id="carrinho">
+      <div id="itens-carrinho"><p class="vazio">Seu carrinho está vazio. Escolha algo no cardápio.</p></div>
+      <div class="total" id="total"></div>
+
+      <label>Seu nome</label>
+      <input type="text" id="nome" placeholder="Digite seu nome">
+
+      <label>Como você quer receber?</label>
+      <select id="tipo">
+        <option value="Entrega">Entrega</option>
+        <option value="Retirada no local">Retirada no local</option>
+      </select>
+
+      <div id="campo-endereco">
+        <label>Endereço de entrega</label>
+        <input type="text" id="endereco" placeholder="Rua, número, bairro">
+      </div>
+
+      <label>Forma de pagamento</label>
+      <select id="pagamento">
+        <option>Pix</option>
+        <option>Dinheiro</option>
+        <option>Cartão</option>
+      </select>
+
+      <label>Observações (opcional)</label>
+      <textarea id="obs" rows="2" placeholder="Ex: sem milho, troco para 50"></textarea>
+
+      <button class="btn-verde" onclick="enviarPedido()">Enviar pedido pelo WhatsApp</button>
     </div>
   </section>
 
@@ -183,14 +210,163 @@
     <div class="foto">Espaço para o mapa</div>
   </section>
 
-  <section class="centro">
-    <h2>Faça seu pedido</h2>
-    <a class="botao" href="https://wa.me/55SEUNUMERO">Chamar no WhatsApp</a>
-  </section>
-
   <footer>
     Zona Sul Lanches e Hot Dog • Site de exemplo
   </footer>
+
+  <div class="barra-carrinho">
+    <div>
+      <div id="barra-qtd">0 itens</div>
+      <strong id="barra-total">R$ 0,00</strong>
+    </div>
+    <button onclick="irParaPedido()">Ver pedido</button>
+  </div>
+
+  <script>
+    // ===== CONFIGURAÇÃO: troque aqui o número do WhatsApp =====
+    var WHATSAPP = "5500000000000";
+
+    // ===== CARDÁPIO: cada linha é um produto =====
+    // formato: { id, nome, descricao, preco }
+    var lanches = [
+      { id: 1, nome: "Hot Dog Simples", descricao: "Pão, salsicha, molhos e batata palha.", preco: 10.00 },
+      { id: 2, nome: "Hot Dog Completo", descricao: "Pão, salsicha, presunto, queijo, molhos e batata palha.", preco: 14.00 },
+      { id: 3, nome: "Hot Dog Duplo", descricao: "Duas salsichas, queijo, milho, molhos e batata palha.", preco: 18.00 },
+      { id: 4, nome: "Hot Dog Especial da Casa", descricao: "Descrição do lanche especial.", preco: 20.00 },
+      { id: 5, nome: "Combo Hot Dog + Suco", descricao: "Hot dog completo mais um suco.", preco: 18.00 }
+    ];
+
+    var bebidas = [
+      { id: 11, nome: "Suco", descricao: "", preco: 6.00 },
+      { id: 12, nome: "Refrigerante lata", descricao: "", preco: 6.00 },
+      { id: 13, nome: "Refrigerante 2 litros", descricao: "", preco: 12.00 },
+      { id: 14, nome: "Água", descricao: "", preco: 3.00 }
+    ];
+
+    // ===== A PARTIR DAQUI, NÃO PRECISA MEXER =====
+    var todos = lanches.concat(bebidas);
+    var carrinho = {}; // id -> quantidade
+
+    function dinheiro(v) {
+      return "R$ " + v.toFixed(2).replace(".", ",");
+    }
+
+    function desenharLista(lista, idElemento, comFoto) {
+      var html = "";
+      for (var i = 0; i < lista.length; i++) {
+        var p = lista[i];
+        html += '<div class="item">';
+        if (comFoto) { html += '<div class="foto">Foto</div>'; }
+        html += '<h3>' + p.nome + '</h3>';
+        if (p.descricao) { html += '<p>' + p.descricao + '</p>'; }
+        html += '<div class="linha-add">';
+        html += '<span class="preco">' + dinheiro(p.preco) + '</span>';
+        html += '<button class="btn-add" onclick="adicionar(' + p.id + ')">Adicionar</button>';
+        html += '</div></div>';
+      }
+      document.getElementById(idElemento).innerHTML = html;
+    }
+
+    function achar(id) {
+      for (var i = 0; i < todos.length; i++) {
+        if (todos[i].id === id) { return todos[i]; }
+      }
+      return null;
+    }
+
+    function adicionar(id) {
+      carrinho[id] = (carrinho[id] || 0) + 1;
+      atualizar();
+    }
+
+    function mudar(id, delta) {
+      carrinho[id] = (carrinho[id] || 0) + delta;
+      if (carrinho[id] <= 0) { delete carrinho[id]; }
+      atualizar();
+    }
+
+    function atualizar() {
+      var html = "";
+      var total = 0;
+      var qtdTotal = 0;
+      for (var id in carrinho) {
+        var p = achar(parseInt(id));
+        var q = carrinho[id];
+        var sub = p.preco * q;
+        total += sub;
+        qtdTotal += q;
+        html += '<div class="linha-carrinho">';
+        html += '<div>' + p.nome + '<br><small>' + dinheiro(sub) + '</small></div>';
+        html += '<div class="qtd">';
+        html += '<button onclick="mudar(' + id + ', -1)">-</button>';
+        html += '<span>' + q + '</span>';
+        html += '<button onclick="mudar(' + id + ', 1)">+</button>';
+        html += '</div></div>';
+      }
+      if (qtdTotal === 0) {
+        html = '<p class="vazio">Seu carrinho está vazio. Escolha algo no cardápio.</p>';
+        document.getElementById("total").innerHTML = "";
+      } else {
+        document.getElementById("total").innerHTML = "Total: " + dinheiro(total);
+      }
+      document.getElementById("itens-carrinho").innerHTML = html;
+      document.getElementById("barra-qtd").innerHTML = qtdTotal + (qtdTotal === 1 ? " item" : " itens");
+      document.getElementById("barra-total").innerHTML = dinheiro(total);
+    }
+
+    function irParaPedido() {
+      document.getElementById("area-pedido").scrollIntoView({ behavior: "smooth" });
+    }
+
+    document.getElementById("tipo").addEventListener("change", function () {
+      var entrega = this.value === "Entrega";
+      document.getElementById("campo-endereco").style.display = entrega ? "block" : "none";
+    });
+
+    function enviarPedido() {
+      var ids = Object.keys(carrinho);
+      if (ids.length === 0) {
+        alert("Adicione pelo menos um item ao pedido.");
+        return;
+      }
+      var nome = document.getElementById("nome").value.trim();
+      var tipo = document.getElementById("tipo").value;
+      var endereco = document.getElementById("endereco").value.trim();
+      var pagamento = document.getElementById("pagamento").value;
+      var obs = document.getElementById("obs").value.trim();
+
+      if (nome === "") {
+        alert("Digite seu nome.");
+        return;
+      }
+      if (tipo === "Entrega" && endereco === "") {
+        alert("Digite o endereço de entrega.");
+        return;
+      }
+
+      var texto = "*Novo pedido - Zona Sul Lanches*%0A%0A";
+      var total = 0;
+      for (var i = 0; i < ids.length; i++) {
+        var p = achar(parseInt(ids[i]));
+        var q = carrinho[ids[i]];
+        total += p.preco * q;
+        texto += q + "x " + p.nome + " - " + dinheiro(p.preco * q) + "%0A";
+      }
+      texto += "%0A*Total: " + dinheiro(total) + "*%0A%0A";
+      texto += "Nome: " + nome + "%0A";
+      texto += "Tipo: " + tipo + "%0A";
+      if (tipo === "Entrega") { texto += "Endereço: " + endereco + "%0A"; }
+      texto += "Pagamento: " + pagamento + "%0A";
+      if (obs !== "") { texto += "Obs: " + obs + "%0A"; }
+
+      var link = "https://wa.me/" + WHATSAPP + "?text=" + encodeURI(texto).replace(/%250A/g, "%0A");
+      window.open(link, "_blank");
+    }
+
+    desenharLista(lanches, "lista-lanches", true);
+    desenharLista(bebidas, "lista-bebidas", false);
+    atualizar();
+  </script>
 
 </body>
 </html>
