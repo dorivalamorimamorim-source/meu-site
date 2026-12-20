@@ -3,51 +3,194 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Edyvan Amorim | Técnico em Mecatrônica</title>
+  <title>Zona Sul Lanches e Hot Dog</title>
   <style>
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, sans-serif;
       margin: 0;
-      background: #f4f4f4;
-      color: #222;
-      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fff8ee;
+      color: #2b1a10;
     }
     header {
-      background: #1f3a5f;
-      color: white;
-      padding: 40px 20px;
+      background: #c8281e;
+      color: #fff;
+      text-align: center;
+      padding: 36px 16px;
     }
-    section {
-      padding: 30px 20px;
-      max-width: 600px;
-      margin: auto;
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; font-size: 1.1rem; color: #ffe08a; }
+    section { max-width: 900px; margin: auto; padding: 28px 16px; }
+    h2 {
+      color: #c8281e;
+      border-bottom: 3px solid #f5a623;
+      padding-bottom: 6px;
     }
-    a.botao {
+    .foto {
+      background: #f1e2cc;
+      border: 2px dashed #c9a46b;
+      border-radius: 10px;
+      min-height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #8a6a3a;
+      font-size: 0.95rem;
+      padding: 10px;
+    }
+    .grade {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .item {
+      background: #fff;
+      border-radius: 10px;
+      padding: 14px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .item h3 { margin: 10px 0 4px; }
+    .item p { margin: 0 0 8px; font-size: 0.95rem; color: #5b4636; }
+    .preco { font-weight: bold; color: #2e8b57; font-size: 1.1rem; }
+    .aviso { font-size: 0.85rem; color: #8a6a3a; font-style: italic; }
+    .botao {
       display: inline-block;
-      background: #2e8b57;
-      color: white;
-      padding: 12px 24px;
-      border-radius: 6px;
+      background: #25a244;
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 30px;
       text-decoration: none;
-      margin-top: 15px;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    .centro { text-align: center; }
+    footer {
+      background: #2b1a10;
+      color: #f5e6cc;
+      text-align: center;
+      padding: 20px 16px;
+      font-size: 0.9rem;
     }
   </style>
 </head>
 <body>
+
   <header>
-    <h1>Edyvan Amorim</h1>
-    <p>Técnico em Mecatrônica e Operador de Máquina CNC</p>
+    <h1>Zona Sul Lanches e Hot Dog</h1>
+    <p>O melhor hot dog da região, até de madrugada</p>
   </header>
 
-  <section>
-    <h2>Sobre mim</h2>
-    <p>Trabalho com corte a laser e calandra, e tenho formação técnica pelo SENAI em Mecatrônica e Sistemas Automatizados. Moro em Várzea Grande, MT.</p>
+  <section class="centro">
+    <a class="botao" href="https://wa.me/55SEUNUMERO">Pedir pelo WhatsApp</a>
+    <p>Entrega sem contato disponível</p>
   </section>
 
   <section>
-    <h2>Contato</h2>
-    <p>Fale comigo pelo WhatsApp:</p>
-    <a class="botao" href="https://wa.me/65993576601">Chamar no WhatsApp</a>
+    <h2>Nossos destaques</h2>
+    <div class="grade">
+      <div class="foto">Espaço para foto do lanche</div>
+      <div class="foto">Espaço para foto do lanche</div>
+      <div class="foto">Espaço para foto do lanche</div>
+    </div>
   </section>
+
+  <section>
+    <h2>Cardápio</h2>
+    <p class="aviso">Itens e preços de exemplo. Serão trocados pelo cardápio real.</p>
+    <div class="grade">
+
+      <div class="item">
+        <div class="foto">Foto</div>
+        <h3>Hot Dog Simples</h3>
+        <p>Pão, salsicha, molhos e batata palha.</p>
+        <span class="preco">R$ 00,00</span>
+      </div>
+
+      <div class="item">
+        <div class="foto">Foto</div>
+        <h3>Hot Dog Completo</h3>
+        <p>Pão, salsicha, presunto, queijo, molhos e batata palha.</p>
+        <span class="preco">R$ 00,00</span>
+      </div>
+
+      <div class="item">
+        <div class="foto">Foto</div>
+        <h3>Hot Dog Duplo</h3>
+        <p>Duas salsichas, queijo, milho, molhos e batata palha.</p>
+        <span class="preco">R$ 00,00</span>
+      </div>
+
+      <div class="item">
+        <div class="foto">Foto</div>
+        <h3>Hot Dog Especial da Casa</h3>
+        <p>Descrição do lanche especial.</p>
+        <span class="preco">R$ 00,00</span>
+      </div>
+
+      <div class="item">
+        <div class="foto">Foto</div>
+        <h3>Lanche (a definir)</h3>
+        <p>Descrição do lanche.</p>
+        <span class="preco">R$ 00,00</span>
+      </div>
+
+      <div class="item">
+        <div class="foto">Foto</div>
+        <h3>Combo</h3>
+        <p>Lanche mais bebida.</p>
+        <span class="preco">R$ 00,00</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Bebidas</h2>
+    <div class="grade">
+      <div class="item">
+        <h3>Suco</h3>
+        <span class="preco">R$ 00,00</span>
+      </div>
+      <div class="item">
+        <h3>Refrigerante lata</h3>
+        <span class="preco">R$ 00,00</span>
+      </div>
+      <div class="item">
+        <h3>Refrigerante 2 litros</h3>
+        <span class="preco">R$ 00,00</span>
+      </div>
+      <div class="item">
+        <h3>Água</h3>
+        <span class="preco">R$ 00,00</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Nosso espaço</h2>
+    <div class="grade">
+      <div class="foto">Espaço para foto do local</div>
+      <div class="foto">Espaço para foto do local</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Horário e localização</h2>
+    <p><strong>Abrimos às 17h30.</strong> Horário de fechamento: a definir.</p>
+    <p>Endereço: a preencher.</p>
+    <p>Avaliação no Google: 4,7 estrelas.</p>
+    <div class="foto">Espaço para o mapa</div>
+  </section>
+
+  <section class="centro">
+    <h2>Faça seu pedido</h2>
+    <a class="botao" href="https://wa.me/55SEUNUMERO">Chamar no WhatsApp</a>
+  </section>
+
+  <footer>
+    Zona Sul Lanches e Hot Dog • Site de exemplo
+  </footer>
+
 </body>
 </html>
